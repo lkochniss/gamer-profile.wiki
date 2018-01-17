@@ -11,5 +11,6 @@ Welcome to the gamer-profile wiki!
 * [The Frontend Navigation](https://github.com/lkochniss/gamer-profile/wiki/The-Frontend-Navigation)
 * [The Frontend Game Page](https://github.com/lkochniss/gamer-profile/wiki/The-Frontend-Game-Page)
 * [The Frontend Blog List](https://github.com/lkochniss/gamer-profile/wiki/The-Frontend-Blog-List)
+* [The Frontend Blog Post](https://github.com/lkochniss/gamer-profile/wiki/The-Frontend-Blog-Post)
 
 ## Backend Features
