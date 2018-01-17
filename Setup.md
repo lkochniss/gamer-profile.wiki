@@ -1,3 +1,5 @@
+last changed for Release 0.3
+
 To Setup the gamer-profile clone it to your desired directory with git@github.com:lkochniss/gamer-profile.git
 
 Next you need composer, make and either docker with docker-composer or at least php, node and yarn installed locally. I use composer outside of composer, which is kind of a bad behavior I need to work on but I install my docker-compose as a dependency through composer - so I sticked to using it outside of docker.
