@@ -1,3 +1,5 @@
+**last changed for Release 0.3**
+
 Welcome to the gamer-profile wiki!
 ## Setup
 * [Setup](https://github.com/lkochniss/gamer-profile/wiki/Setup)
