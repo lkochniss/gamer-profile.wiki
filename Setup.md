@@ -1,4 +1,4 @@
-last changed for Release 0.3
+**last changed for Release 0.3**
 
 To Setup the gamer-profile clone it to your desired directory with git@github.com:lkochniss/gamer-profile.git
 
