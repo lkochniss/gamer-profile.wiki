@@ -1,1 +1,11 @@
 Welcome to the gamer-profile wiki!
+## Setup
+* [Setup](https://github.com/lkochniss/gamer-profile/wiki/Setup)
+
+## Frontend Features
+* [Recently Played Games](https://github.com/lkochniss/gamer-profile/wiki/Recently-Played-Games)
+* [Top Played Games](https://github.com/lkochniss/gamer-profile/wiki/Top-Played-Games)
+* [List of Games](https://github.com/lkochniss/gamer-profile/wiki/List-of-Games)
+* [The Frontend Navigation](https://github.com/lkochniss/gamer-profile/wiki/The-Frontend-Navigation)
+
+## Backend Features
