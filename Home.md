@@ -18,3 +18,4 @@ Welcome to the gamer-profile wiki!
 * [The Backend BlogPost List](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-BlogPost-Overview)
 * [The Backend Game List](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-Game-List)
 * [The Backend Purchase List](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-Purchase-List)
+* [The Backend Creating a BlogPost](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-Creating-a-BlogPost)
