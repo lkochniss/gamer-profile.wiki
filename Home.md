@@ -20,3 +20,4 @@ Welcome to the gamer-profile wiki!
 * [The Backend Purchase List](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-Purchase-List)
 * [The Backend Creating or Editing a BlogPost](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-Creating-or-Editing--a-BlogPost)
 * [The Backend Creating or Editing a Purchase](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-Creating-or-Edtiting-a-Purchase)
+* [The Backend Editing a Game](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-Editing-a-Game)
