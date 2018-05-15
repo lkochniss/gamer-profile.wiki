@@ -17,6 +17,7 @@ Welcome to the gamer-profile wiki!
 * [The Frontend Blog Post](https://github.com/lkochniss/gamer-profile/wiki/The-Frontend-Blog-Post)
 
 ## Backend Features
+* [The Backend Dashboard](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-Dashboard)
 * [The Backend Login Page](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-Login-Page)
 * [The Backend BlogPost List](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-BlogPost-Overview)
 * [The Backend Game List](https://github.com/lkochniss/gamer-profile/wiki/The-Backend-Game-List)
