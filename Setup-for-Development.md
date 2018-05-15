@@ -9,6 +9,7 @@ To install the project run `make install`. This will execute a composer install,
 The next step is up to you to switch the parameter values within the .env with your desired values. To have a working gamer-profile you'll need at least to fill the following
 * STEAM_API_KEY
 * STEAM_USER_ID
+* STEAM_USER_NAME
 
 You'll get an API Key at the [official Steam Page](https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwjEkZzAw97YAhWCy6QKHVF8Dh0QFggoMAA&url=https%3A%2F%2Fsteamcommunity.com%2Fdev%2Fapikey&usg=AOvVaw281oTTbCiOWCk-gtN5C5mM) and the Steam ID can be found via [Steam ID](https://steamid.xyz). You need the Steam64 ID.
 
