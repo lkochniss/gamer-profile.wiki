@@ -1,8 +1,9 @@
-**last changed for Release 0.3**
+**last changed for Release 0.4**
 
 Welcome to the gamer-profile wiki!
 ## Setup
-* [Setup](https://github.com/lkochniss/gamer-profile/wiki/Setup)
+* [Setup for Development](https://github.com/lkochniss/gamer-profile/wiki/Setup-for-Development)
+* [Setup for Production](https://github.com/lkochniss/gamer-profile/wiki/Setup-for-Production)
 
 ## Frontend Features
 * [Recently Played Games](https://github.com/lkochniss/gamer-profile/wiki/Recently-Played-Games)
